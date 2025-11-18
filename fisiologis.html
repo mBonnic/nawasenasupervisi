@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fisiologis - NAWASENA</title>
+  <link rel="icon" type="image/png" href="gambar/logo.png">
+
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f4ef;
+      color: #3e2f20;
+      line-height: 1.6;
+    }
+
+    header img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    nav {
+      background: linear-gradient(90deg, #c89f6c, #f1d8b2);
+      padding: 12px 15px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #3e2f20;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #7b4e24;
+      transform: scale(1.05);
+    }
+
+    .menu-toggle {
+      display: none;
+      background-color: #c89f6c;
+      color: #3e2f20;
+      border: none;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px 15px;
+      border-radius: 8px;
+      margin: 10px 0 0 15px;
+      cursor: pointer;
+    }
+
+    main {
+      background-color: #fffdf8;
+      margin: 30px auto;
+      padding: 25px 30px;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    h2, h3 {
+      color: #5b3a29;
+    }
+    
+    h2 {
+      text-align: left;
+    }
+    
+    h3 {
+      text-align: center;
+    }
+    
+
+    .link-box {
+      display: block;
+      background-color: #f1d8b2;
+      color: #3e2f20;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      width: 80%;
+      margin: 10px auto;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .link-box:hover {
+      background-color: #c89f6c;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background: linear-gradient(90deg, #c89f6c, #f1d8b2);
+      color: #3e2f20;
+      text-align: center;
+      padding: 18px;
+      margin-top: 40px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 480px) {
+      nav { display: none; flex-direction: column; align-items: center; }
+      .menu-toggle { display: block; }
+      nav.active { display: flex; }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <img src="gambar/nawasena.jpg" alt="Banner NAWASENA">
+</header>
+
+<button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+<nav id="navbar">
+  <a href="index.html">Beranda</a>
+  <a href="fisiologis.html">Fisiologis</a>
+  <a href="psikologis.html">Psikologis</a>
+  <a href="perilaku.html">Perilaku</a>
+  <a href="lingkungan.html">Lingkungan</a>
+  <a href="skp.html">SKP</a>
+  <a href="sop.html">SOP</a>
+</nav>
+
+<main>
+  <h2>FISIOLOGIS</h2>
+
+  <!-- RESPIRASI -->
+  <section>
+    <h3>Respirasi</h3>
+    <a class="link-box" href="https://forms.gle/eMtPAhQNfB3mbyf66" target="_blank">Fisioterapi Dada</a>
+    <a class="link-box" href="https://forms.gle/EW1yCU9vYXg3Re9Z6" target="_blank">Latihan Batuk Efektif</a>
+    <a class="link-box" href="https://forms.gle/E2T9CSe11nkPBpF77" target="_blank">Latihan Pernapasan</a>
+    <a class="link-box" href="https://forms.gle/uHkwSpJeXk91VgrYA" target="_blank">Pemantauan Pernapasan</a>
+    <a class="link-box" href="https://forms.gle/r7hSPLkHo6P7u8hn6" target="_blank">Pemantauan Saturasi Oksigen</a>
+    <a class="link-box" href="https://forms.gle/pPR9ffwAL9o7GUck8" target="_blank">Pemberian Obat Inhalasi</a>
+    <a class="link-box" href="https://forms.gle/BSG3WrGo7vJNaadd7" target="_blank">Pemberian Oksigen dengan Nasal Kanul</a>
+    <a class="link-box" href="https://forms.gle/j8zqB2UYBZQEySzs5" target="_blank">Pengaturan Posisi Fowler</a>
+    <a class="link-box" href="https://forms.gle/cVAZPE44P43ugykK9" target="_blank">Pengaturan Posisi Semi-Fowler</a>
+    <a class="link-box" href="https://forms.gle/JRiqYLsa4Hh9BsJa7" target="_blank">Penghisapan Jalan Napas</a>
+    <a class="link-box" href="https://docs.google.com/spreadsheets/d/1bZYsV4DLKd6MNVg1cx9eME00rNBrEYcPh7Fjtfqc58k/edit?usp=sharing" target="_blank"><strong>Rekapan Data Kategori Respirasi</strong></a>
+  </section>
+
+  <!-- SIRKULASI -->
+  <section>
+    <h3>Sirkulasi</h3>
+    <a class="link-box" href="https://forms.gle/kXhqFnMc8WPK3vV2A" target="_blank">Pemantauan Capillary Refill Time (CRT)</a>
+    <a class="link-box" href="https://forms.gle/m1iEFpqx9CWGtzc59" target="_blank">Praktek Menyuntik Aman</a>
+    <a class="link-box" href="https://forms.gle/R3maoVTcEEtCbtBfA" target="_blank">Pemasangan Akses Intravena</a>
+    <a class="link-box" href="https://forms.gle/CrsVHgYfXzPhRZ3t7" target="_blank">Pengambilan Sampel Darah Arteri</a>
+    <a class="link-box" href="https://forms.gle/sB2QQLwfURW5JfjQ7" target="_blank">Pengambilan Sampel Darah Kapiler</a>
+    <a class="link-box" href="https://forms.gle/aNi3Kd53KDZGygcz8" target="_blank">Pengambilan Sampel Darah Vena</a>
+    <a class="link-box" href="https://forms.gle/tDDzDsKGWYJj3xsg7" target="_blank">Pemberian Obat Intramuskuler</a>
+    <a class="link-box" href="https://forms.gle/NuJPj6fiN6bHDufM8" target="_blank">Pemberian Obat Intraosseus</a>
+    <a class="link-box" href="https://forms.gle/zY8XzxSCMTqVkZWZA" target="_blank">Pemberian Obat Intravena</a>
+    <a class="link-box" href="https://docs.google.com/forms/d/e/1FAIpQLSfT9BfOAmh2Kw522OEe68PYJwEM5U9YPOsZFRVAnGXmqYP98Q/viewform?usp=dialog" target="_blank">Pemberian Obat Intravena Melalui Selang Infus</a>
+    <a class="link-box" href="https://forms.gle/kTSY47McgiZtybJc7" target="_blank">Pemberian Obat Subkutan</a>
+    <a class="link-box" href="https://forms.gle/4gS26ZdhoHVmtTZP6" target="_blank">Pemberian Produk Darah</a>
+    <a class="link-box" href="https://forms.gle/kWWuHKbxVPrdToRE8" target="_blank">Pengambilan Spesimen</a>
+    <a class="link-box" href="https://forms.gle/xoPx9gRsBpPEXUVk9" target="_blank">Perekaman EKG 12 Sadapan</a>
+    <a class="link-box" href="https://forms.gle/DJaCoYR4N1EU1wm58" target="_blank">Rehabilitasi Jantung</a>
+    <a class="link-box" href="https://docs.google.com/spreadsheets/d/1EnBWFqZBwOUd4rD0rL2hzlzzHePdX5eu3ac-R9xePf4/edit?usp=sharing" target="_blank"><strong>Rekapan Data Kategori Sirkulasi</strong></a>
+  </section>
+
+  <!-- NUTRISI DAN CAIRAN -->
+  <section>
+    <h3>Nutrisi dan Cairan</h3>
+    <a class="link-box" href="https://forms.gle/67GQQQWiKG4VzhzP6" target="_blank">Pemantauan Intake dan Output Cairan</a>
+    <a class="link-box" href="https://forms.gle/jQkGjfXjjM9UAQ2z6" target="_blank">Pemantauan Kepatenan Selang Nasogastrik</a>
+    <a class="link-box" href="https://forms.gle/69dRSNR7dtfTnMxd8" target="_blank">Pemantauan Residu Gaster</a>
+    <a class="link-box" href="https://forms.gle/6eCWX6uJPMCcrp4v9" target="_blank">Pemantauan Gejala Hiperglikemia</a>
+    <a class="link-box" href="https://forms.gle/P4UUN1zbXaWhrDEc8" target="_blank">Pemantauan Gejala Hipervolemia</a>
+    <a class="link-box" href="https://forms.gle/nHvsKYBStsbHmYXL7" target="_blank">Pemantauan Gejala Hipoglikemia</a>
+    <a class="link-box" href="https://forms.gle/9fVa6HdQTQFEk41q9" target="_blank">Pemantauan Gejala Hipovolemia</a>
+    <a class="link-box" href="https://forms.gle/L76bhWw3joHyAL6w7" target="_blank">Pemantauan Ketidakseimbangan Elektrolit</a>
+    <a class="link-box" href="https://forms.gle/Pkr2uUbi82h38MLXA" target="_blank">Pemasangan Selang Nasogastrik</a>
+    <a class="link-box" href="https://forms.gle/u7gcB8HSYee4DjdS8" target="_blank">Pemberian Cairan Intravena</a>
+    <a class="link-box" href="https://forms.gle/yxTUTNkFw9rF7xw78" target="_blank">Pemberian Obat via Selang Nasogastrik</a>
+    <a class="link-box" href="https://forms.gle/nazafmkyGmzLs1JcA" target="_blank">Perawatan Resusitasi Cairan</a>
+    <a class="link-box" href="https://forms.gle/ruCNfVcHe3ei55uR8" target="_blank">Deteksi Dini Status Gizi</a>
+    <a class="link-box" href="https://docs.google.com/spreadsheets/d/1sFx8qJLm0Le_JEVyGXgn6OtoCV-Hx7GUOn4_ofe6wHo/edit?usp=sharing" target="_blank"><strong>Rekapan Data Nutrisi & Cairan</strong></a>
+  </section>
+
+  <!-- ELIMINASI -->
+  <section>
+    <h3>Eliminasi</h3>
+    <a class="link-box" href="https://forms.gle/9nLf2BEMB3ivJaBS7" target="_blank">Kateter Urine (Laki-laki)</a>
+    <a class="link-box" href="https://forms.gle/fpRz842cTdsB9pcp8" target="_blank">Kateter Urine (Perempuan)</a>
+    <a class="link-box" href="https://docs.google.com/spreadsheets/d/1Sulz188kGj6mg3pzrwTHw2kXuHJCECwSYedr3cA4slo/edit?usp=sharing" target="_blank"><strong>Rekapan Data Eliminasi</strong></a>
+  </section>
+
+  <!-- AKTIVITAS DAN ISTIRAHAT -->
+  <section>
+    <h3>Aktivitas dan Istirahat</h3>
+    <a class="link-box" href="https://forms.gle/X1fJwojk9Aqtn7Au5" target="_blank">Dukungan Ambulasi</a>
+    <a class="link-box" href="https://forms.gle/jBhzDUhErV78beLN6" target="_blank">Dukungan Mobilitas Fisik</a>
+    <a class="link-box" href="https://forms.gle/5ZFngP9iWjd9KWZ97" target="_blank">Dukungan Tidur</a>
+    <a class="link-box" href="https://forms.gle/r8zaDGA3W4cypFJE7" target="_blank">Latihan Tentang Gerak</a>
+    <a class="link-box" href="https://forms.gle/b24uv4FeWzXNdnpt5" target="_blank">Tirah Baring</a>
+    <a class="link-box" href="https://docs.google.com/spreadsheets/d/1s3b_h8K382Yu-LWNgHMfYwrt6YRezi3D4bVlicAdc5A/edit?usp=sharing" target="_blank"><strong>Rekapan Data Aktivitas & Istirahat</strong></a>
+  </section>
+
+  <!-- NEUROSENSORI -->
+  <section>
+    <h3>Neurosensori</h3>
+    <a class="link-box" href="https://forms.gle/s5oy52TWw38duRvh6" target="_blank">Pemantauan Kesadaran (GCS)</a>
+    <a class="link-box" href="https://forms.gle/B4sCmt2KpPNJEiMx5" target="_blank">Pemantauan Orientasi</a>
+    <a class="link-box" href="https://docs.google.com/spreadsheets/d/15U--MRNOJqsDwh8J1oAtUXIkM5R7sdTUegtue34f-oc/edit?usp=sharing" target="_blank"><strong>Rekapan Data Neurosensori</strong></a>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 NAWASENA | Nursing Awareness and Supervision Enhancement</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>

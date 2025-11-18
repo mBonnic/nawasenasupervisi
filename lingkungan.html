@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lingkungan - NAWASENA</title>
+  <link rel="icon" type="image/png" href="gambar/logo.png">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f4ef;
+      color: #3e2f20;
+      line-height: 1.6;
+    }
+
+    header img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Navbar */
+    nav {
+      background: linear-gradient(90deg, #c89f6c, #f1d8b2);
+      padding: 12px 15px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #3e2f20;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #7b4e24;
+      transform: scale(1.05);
+    }
+
+    /* Tombol menu untuk HP */
+    .menu-toggle {
+      display: none;
+      background-color: #c89f6c;
+      color: #3e2f20;
+      border: none;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px 15px;
+      border-radius: 8px;
+      margin: 10px 0 0 15px;
+      cursor: pointer;
+    }
+
+    main {
+      background-color: #fffdf8;
+      margin: 30px auto;
+      padding: 25px 30px;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    h2, h3 {
+      color: #5b3a29;
+    }
+
+    .link-box {
+      display: block;
+      background-color: #f1d8b2;
+      color: #3e2f20;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      width: 80%;          /* atur lebar */
+      margin: 10px auto;   /* pusatkan horizontal */
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .link-box:hover {
+      background-color: #c89f6c;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    section {
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #c89f6c, #f1d8b2);
+      color: #3e2f20;
+      text-align: center;
+      padding: 18px;
+      margin-top: 40px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      nav a { font-size: 15px; }
+    }
+
+    @media (max-width: 480px) {
+      nav { display: none; flex-direction: column; align-items: center; }
+      .menu-toggle { display: block; }
+      nav.active { display: flex; }
+      nav a { font-size: 15px; padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="gambar/nawasena.jpg" alt="Banner NAWASENA">
+  </header>
+
+  <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+  <nav id="navbar">
+    <a href="index.html">Beranda</a>
+    <a href="fisiologis.html">Fisiologis</a>
+    <a href="psikologis.html">Psikologis</a>
+    <a href="perilaku.html">Perilaku</a>
+    <a href="lingkungan.html">Lingkungan</a>
+    <a href="skp.html">SKP</a>
+    <a href="sop.html">SOP</a>
+  </nav>
+
+  <main>
+    <h2>LINGKUNGAN</h2>
+    <section>
+        <h3>Keamanan dan Proteksi</h3>
+
+        <a href="https://forms.gle/8u7YneWCBG5diTTG7" class="link-box" target="_blank">Manajemen Reaksi Alergi</a>
+        <a href="https://forms.gle/KoQECnA6FBGKJVnq8" class="link-box" target="_blank">Pelepasan Alat Pelindung Diri (APD)</a>
+        <a href="https://forms.gle/eintr4G63UCvXBeb8" class="link-box" target="_blank">Pelepasan Alat Pelindung Diri: Coverall</a>
+        <a href="https://forms.gle/z4LCth3moBqPUfoH9" class="link-box" target="_blank">Pelepasan Alat Pelindung Diri: Gown</a>
+        <a href="https://forms.gle/kijkMm1q6mHyiArx5" class="link-box" target="_blank">Pemasangan Alat Pelindung Diri (APD)</a>
+        <a href="https://forms.gle/vyHeW5mJ8JPKs9CH7" class="link-box" target="_blank">Pemasangan Alat Pelindung Diri: Coverall</a>
+        <a href="https://forms.gle/k2kNp6UNrybnAt888" class="link-box" target="_blank">Pemasangan Alat Pelindung Diri: Gown</a>
+        <a href="https://forms.gle/bUiqRAjMx5xombvg6" class="link-box" target="_blank">Pemantauan Cedera</a>
+        <a href="https://forms.gle/JDZjeavrN2H9dEwr8" class="link-box" target="_blank">Pencegahan Infeksi</a>
+        <a href="https://forms.gle/cWCCykGDQW3oW2im6" class="link-box" target="_blank">Pencegahan Jatuh</a>
+        <a href="https://forms.gle/DW3HrAGMbQaxCs8g7" class="link-box" target="_blank">5 Momen Cuci Tangan</a>
+        <a href="https://forms.gle/isemgnajWLSAz3fx5" class="link-box" target="_blank">Cuci Tangan Hand Rub</a>
+        <a href="https://forms.gle/qNgcW2N96vtq872n7" class="link-box" target="_blank">Cuci Tangan Hand Wash</a>
+        <a href="https://forms.gle/9NzZHcpcyqHJY8XN8" class="link-box" target="_blank">Perawatan Integritas Kulit</a>
+        <a href="https://forms.gle/FhsbtMtANC94Q6st6" class="link-box" target="_blank">Perawatan Luka</a>
+        <a href="https://forms.gle/R7Pp64WdwFFCuBWQA" class="link-box" target="_blank">Skrining Pasien Isolasi</a>
+        <a href="https://forms.gle/QLtC2qVLnkutdjWz6" class="link-box" target="_blank">Transfer Pasien</a>
+        <a href="https://docs.google.com/spreadsheets/d/11oXgpPdtQP9aKuf3P5IcgTqE__uojg7LeVWLl7j9cm4/edit?usp=sharing" 
+           class="link-box" target="_blank"><b>Rekapan Data Kategori Keamanan dan Proteksi</b></a>
+    </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 NAWASENA | Nursing Awareness and Supervision Enhancement</p>
+</footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navbar").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>

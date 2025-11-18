@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daftar SOP - NAWASENA</title>
+  <link rel="icon" type="image/png" href="gambar/logo.png">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f4ef;
+      color: #3e2f20;
+      line-height: 1.6;
+    }
+
+    header {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    header img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Navbar utama */
+    nav {
+      background: linear-gradient(90deg, #c89f6c, #f1d8b2);
+      padding: 12px 15px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      transition: all 0.3s ease;
+    }
+
+    nav a {
+      color: #3e2f20;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #7b4e24;
+      transform: scale(1.05);
+    }
+
+    /* Tombol menu (hamburger) */
+    .menu-toggle {
+      display: none;
+      background-color: #c89f6c;
+      color: #3e2f20;
+      border: none;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px 15px;
+      border-radius: 8px;
+      margin: 10px 0 0 15px;
+      cursor: pointer;
+    }
+
+    main {
+      background-color: #fffdf8;
+      margin: 30px auto;
+      padding: 25px 30px;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #5b3a29;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    #searchInput {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #c89f6c;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #3e2f20;
+      background-color: #fffaf3;
+    }
+
+    .sop-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e7d9c8;
+      transition: background-color 0.3s ease;
+    }
+
+    .sop-item:hover {
+      background-color: #f8efde;
+    }
+
+    .download-btn {
+      background-color: #c89f6c;
+      color: #3e2f20;
+      padding: 6px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .download-btn:hover {
+      background-color: #b2834e;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: linear-gradient(90deg, #c89f6c, #f1d8b2);
+      color: #3e2f20;
+      text-align: center;
+      padding: 18px;
+      margin-top: 40px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    /* Responsif Tablet */
+    @media (max-width: 768px) {
+      main {
+        padding: 20px;
+        margin: 20px;
+      }
+      nav a {
+        font-size: 15px;
+      }
+    }
+
+    /* Responsif HP */
+    @media (max-width: 480px) {
+      nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      nav a {
+        font-size: 15px;
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="gambar/nawasena.jpg" alt="Banner NAWASENA">
+  </header>
+
+  <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+  <nav id="navbar">
+    <a href="index.html">Beranda</a>
+    <a href="fisiologis.html">Fisiologis</a>
+    <a href="psikologis.html">Psikologis</a>
+    <a href="perilaku.html">Perilaku</a>
+    <a href="lingkungan.html">Lingkungan</a>
+    <a href="skp.html">SKP</a>
+    <a href="sop.html">SOP</a>
+  </nav>
+
+  <main>
+    <h2>DAFTAR SOP DAN SKP PERAWATAN</h2>
+
+    <input type="text" id="searchInput" placeholder="Cari SOP/ SKP...">
+
+    <div id="sopList">
+
+        <!-- Anggota SOP -->
+        <div class="sop-item">
+            <span>Respirasi</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1s-B6EWFO0R2l_Nbrl_8D295enls0MFPH?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Sirkulasi</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1gsYAsi7VMFWzFntioUIKlHK2K7vel6BW?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Nutrisi dan Cairan</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1NO8FM1pQrtZO_17Hof8X63ysgzzwZ9bj?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Eliminasi</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1ffe77InAxGorbYlX3EMxwBr9Tzc1bq44?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Aktivitas dan Istirahat</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1NtaI5lqNjOXcy-fqQXbFOcydQCWOESZa?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Neurosensori</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1W10h16cWdlPSgN36LdJcN9vYMfTLiDta?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Nyeri dan Kenyamanan</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/176jFB-dgW_TLDYIvqwBebyFn1D4p5xQa?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Kebersihan Diri</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1zLajZLykBshm2AYVhAG5SfQYg_5tRmWv?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Penyuluhan dan Pembelajaran</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1bu2nEq1wx82_9UkdnA2P4ZwF6zpYmTMs?usp=drive_link" target="_blank">Download</a>
+        </div>
+        <div class="sop-item">
+            <span>Keamanan dan Proteksi</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1uosUKedaFyhFyhynW2BOww7QLRBIhmy_?usp=drive_link" target="_blank">Download</a>
+        </div>
+
+        <!-- SKP PERAWATAN -->
+        <div class="sop-item">
+            <span>SKP Perawatan</span>
+            <a class="download-btn" href="https://drive.google.com/drive/folders/1wrVAkg-9dZ0uQS-3fTLiTlmKvbS3RhbM?usp=drive_link" target="_blank">Download</a>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 NAWASENA | Nursing Awareness and Supervision Enhancement</p>
+</footer>
+
+  <script>
+    function toggleMenu() {
+        document.getElementById("navbar").classList.toggle("active");
+    }
+
+    const searchInput = document.getElementById('searchInput');
+
+    // Fitur pencarian
+    searchInput.addEventListener('keyup', function () {
+        const filter = this.value.toLowerCase();
+        document.querySelectorAll('.sop-item').forEach(item => {
+            const text = item.textContent.toLowerCase();
+            item.style.display = text.includes(filter) ? '' : 'none';
+        });
+    });
+</script>
+
+</body>
+</html>
